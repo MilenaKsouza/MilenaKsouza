@@ -1,8 +1,6 @@
-<!-- ⚠️ Troque SEU_USUARIO pelo seu @ do GitHub e preencha os links de contato no final -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=230&section=header&text=Olá,%20mundo!%20👩‍💻&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tecnologia%20•%20Criatividade%20•%20Inovação&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=230&section=header&text=Olá,%20mundo!%20 fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tecnologia%20•%20Criatividade%20•%20Inovação&descSize=20&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&multiline=true&width=720&height=100&lines=%3E+Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;%3E+T%C3%A9cnica+em+Programa%C3%A7%C3%A3o+de+Jogos+Digitais;%3E+Apaixonada+por+IA%2C+c%C3%B3digo+e+inova%C3%A7%C3%A3o+%F0%9F%9A%80" alt="Typing SVG" />
@@ -19,7 +17,7 @@
 
 ---
 
-## 👩‍💻 `./sobre-mim`
+##  `./sobre-mim`
 
 ```python
 class Dev:
@@ -38,7 +36,7 @@ Minha caminhada é construída a partir da **busca constante por conhecimento**,
 
 ---
 
-## 🏆 `./competicoes`
+## `./competicoes`
 
 <div align="center">
 
@@ -54,9 +52,9 @@ Minha caminhada é construída a partir da **busca constante por conhecimento**,
 
 ---
 
-## 💡 `./inovacao`
+## `./inovacao`
 
-### 🥇 1º Lugar — Ouse Criar, Cidades Criativas
+### 1º Lugar — Ouse Criar, Cidades Criativas
 Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo voltada à **valorização do artesanato local** e à **conexão entre artesãos e consumidores**.
 
 **Ferramentas utilizadas no projeto:**
@@ -69,16 +67,16 @@ Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo
 
 ---
 
-## 🌐 `./comunidade-e-eventos`
+## `./comunidade-e-eventos`
 
-- 💜 **Vice-Diretora de Marketing** da **Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela **UNICAMP**, contribuindo com comunicação, marketing e o fortalecimento da participação feminina na tecnologia.
-- 🎤 **Expotec 2026**
-- 🌱 **Projeto Caminhos Digitais** — Governo da Paraíba
-- 🏃‍♀️ **Maratona Feminina de Programação** — UFCG
+- **Vice-Diretora de Marketing** da **Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela **UNICAMP**, contribuindo com comunicação, marketing e o fortalecimento da participação feminina na tecnologia.
+- **Expotec 2026**
+- **Projeto Caminhos Digitais** — Governo da Paraíba
+- **Maratona Feminina de Programação** — UFCG
 
 ---
 
-## 🚀 `./projetos`
+## `./projetos`
 
 <div align="center">
 
@@ -91,11 +89,14 @@ Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo
 
 </div>
 
-> 📌 *Fixe seus melhores repositórios aqui no perfil para dar destaque!*
+> 📌https://github.com/MilenaKsouza
+> https://github.com/MilenaKsouza/meu-portfolio
+> https://github.com/MilenaKsouza/Milis
+> https://github.com/MilenaKsouza/WeatherApp
 
 ---
 
-## 🛠️ `./tech-stack`
+## `./tech-stack`
 
 <div align="center">
 
@@ -111,7 +112,7 @@ Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo
 
 ---
 
-## 🎓 `./formacao-e-cursos`
+## `./formacao-e-cursos`
 
 - 🎓 **Análise e Desenvolvimento de Sistemas** — UEPB *(em andamento)*
 - 🎮 **Técnica em Programação de Jogos Digitais** — ECIT Professor Bráulio Maia Júnior
@@ -120,7 +121,7 @@ Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo
 
 ---
 
-## 📊 `./github-stats`
+## `./github-stats`
 
 <div align="center">
 
@@ -139,14 +140,14 @@ Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo
 
 ---
 
-## 📫 `./contato`
+## `./contato`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
-[![Instagram](https://img.shields.io/badge/Instagram-FF00E5?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU_INSTAGRAM)
-[![Email](https://img.shields.io/badge/Email-00F5FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:SEU_EMAIL)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-7B2FFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SEU_PORTFOLIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/milena-karoline-346b7325a/)
+[![Instagram](https://img.shields.io/badge/Instagram-FF00E5?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_milena.karoline/)
+[![Email](https://img.shields.io/badge/Email-00F5FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:milena.karoline.dss@gmail.com)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-7B2FFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://https://milenaksouza.github.io/meu-portfolio/)
 
 <br/>
 
