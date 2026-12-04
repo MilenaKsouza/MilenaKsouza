@@ -1,198 +1,281 @@
-
-<!-- ===================================================== -->
-<!-- MILENA KAROLINE | DEVELOPER PROFILE -->
-<!-- JARVIS / CYBERPUNK EDITION -->
-<!-- ===================================================== -->
+<!-- ======================================================
+     MILENA KAROLINE | JARVIS DEVELOPER SYSTEM
+     GitHub Profile README
+====================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090610,50:40106B,100:9747ED&height=180&section=header&text=MILENA%20KAROLINE&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20AI%20EXPLORER&descAlignY=58&descSize=13"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,40:17113D,75:45217A,100:101C35&text=MILENA%20KAROLINE&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=62&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=B77AFF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Software+Development;Artificial+Intelligence;Building+ideas+into+reality;Welcome+to+my+digital+universe."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=AD8AFF&center=true&vCenter=true&width=650&lines=%3E+Initializing+Milena.dev...;%3E+System+online.;%3E+Software+Development+%7C+AI+Explorer;%3E+Turning+ideas+into+technology." alt="Typing animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-8B5CF6?style=flat-square&labelColor=10101A"/>
+<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-38BDF8?style=flat-square&labelColor=10101A"/>
+<img src="https://img.shields.io/badge/LOCATION-BRAZIL-8B5CF6?style=flat-square&labelColor=10101A"/>
 
 </div>
 
 ---
 
-## ◈ SYSTEM PROFILE
+<div align="center">
 
-```yaml
-name: Milena Karoline
-location: Campina Grande, Paraíba, Brazil
+### ◈ SYSTEM OVERVIEW
 
-education:
-  university: UEPB
-  degree: Análise e Desenvolvimento de Sistemas
-  technical_degree: Programação de Jogos Digitais
+`DEVELOPER PROFILE` · `EDUCATION` · `PROJECTS` · `ACHIEVEMENTS`
 
-current_role:
-  - Vice-Diretora de Marketing da MFP
-    organization: UNICAMP
+</div>
 
-focus:
-  - Software Development
-  - Artificial Intelligence
-  - Programming
-  - Technology and Innovation
+## 01. ABOUT ME | SOBRE MIM
 
-mission: "Aprender, desenvolver e inovar."
-status: Always learning
+```python
+class MilenaKaroline:
+
+    def __init__(self):
+        self.name = "Milena Karoline"
+        self.location = "Campina Grande, Brazil"
+        self.university = "UEPB"
+        self.degree = "Systems Analysis and Development"
+        self.technical_degree = "Digital Game Programming"
+
+        self.interests = [
+            "Software Development",
+            "Artificial Intelligence",
+            "Programming",
+            "Technology & Innovation"
+        ]
+
+        self.current_role = "Vice-Director of Marketing - MFP"
+
+    def mission(self):
+        return "Transforming ideas into technology."
 ```
 
-Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Estadual da Paraíba (UEPB)** e técnica em Programação de Jogos Digitais.
+Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Estadual da Paraíba (UEPB)** e técnica em **Programação de Jogos Digitais**.
 
-Tenho interesse em desenvolvimento de software, programação e Inteligência Artificial, buscando transformar conhecimentos em projetos e soluções reais.
+Minha trajetória na tecnologia é marcada pela curiosidade, aprendizado contínuo e vontade de desenvolver soluções que gerem impacto real.
 
-Também possuo experiência em Marketing, Comunicação e criação de conteúdo digital.
+Tenho interesse em desenvolvimento de software, programação e Inteligência Artificial, explorando novas ferramentas e colocando conhecimentos em prática por meio de projetos.
 
-Atualmente, sou **Vice-Diretora de Marketing da Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela UNICAMP.
+Também atuo na área de Marketing e Comunicação. Atualmente, sou **Vice-Diretora de Marketing da Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela UNICAMP.
 
-Acredito no poder da tecnologia para criar oportunidades, conectar pessoas e transformar ideias.
+**EN:** Systems Analysis and Development student, Digital Game Programming technician and technology enthusiast. Exploring software development and artificial intelligence while building projects and expanding my experience in technology.
 
 ---
 
-## ◈ TECH STACK
+## 02. TECHNOLOGY STACK | TECNOLOGIAS
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,html,css"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
 
-### Tools & Technologies
+### Development & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,flask,ollama"/>
-</p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,flask,figma,ollama&theme=dark" />
 
-### Areas of Interest
+### Other Tools
 
-`Artificial Intelligence` `Software Development` `Machine Learning` `Web Development` `Innovation`
+<img src="https://skillicons.dev/icons?i=canva,illustrator&theme=dark" />
 
----
+</div>
 
-## ◈ FEATURED PROJECTS
+**Areas of Interest**
 
-### 01. UNEARTE — Creative Economy
-
-**Plataforma para valorização do artesanato local.**
-
-Projeto desenvolvido com o objetivo de conectar artesãos e consumidores, incentivando a comercialização de produtos artesanais e fortalecendo a economia criativa.
-
-<kbd>1º LUGAR — OUSE CRIAR, CIDADES CRIATIVAS</kbd>
-
-Tecnologias e ferramentas: Figma, Marvel Prototype, ibisPaint, Adobe Illustrator e GIMP.
-
-### 02. WeatherAPP — Weather Forecast
-
-Aplicação de previsão do tempo desenvolvida com Python, Flask e integração com a OpenWeather API.
-
-🔗 [Acessar aplicação](https://weatherapp-zmmi.onrender.com/)
-
-🔗 [Repositório GitHub](https://github.com/MilenaKsouza/WeatherApp)
-
-### 03. MILIS AI — Personal Assistant
-
-Assistente pessoal de Inteligência Artificial desenvolvido com Python, Flask e Ollama, utilizando modelo de linguagem executado localmente.
-
-Projeto experimental voltado à construção de uma interface inteligente de conversação.
-
-🔗 [Repositório GitHub](https://github.com/MilenaKsouza/Milis)
-
-### 04. MY PORTFOLIO
-
-Meu espaço profissional para apresentar projetos, experiências, certificações e minha trajetória na tecnologia.
-
-🔗 [Acessar portfólio](https://github.com/MilenaKsouza/meu-portfolio)
+`Artificial Intelligence` `Software Engineering` `Web Development` `Innovation` `Creative Technology`
 
 ---
 
-## ◈ ACHIEVEMENTS & RECOGNITION
+## 03. FEATURED PROJECTS | PROJETOS
 
-🏆 **UNEARTE** — 1º lugar no Ouse Criar, Cidades Criativas.
+<div align="center">
 
-🥇 **OPI** — Menção Honrosa na Olimpíada Paraibana de Informática.
+### SELECTED DEVELOPMENT PROJECTS
 
-💻 **OBI** — Semifinalista da Olimpíada Brasileira de Informática, sendo a única mulher da minha cidade nessa etapa.
+</div>
 
-🥈 **OMA** — Medalha de Prata.
+### ◈ 01 — MILIS AI
 
-📚 **ONHB** — Participação na Olimpíada Nacional em História do Brasil.
+**Personal AI Assistant | Assistente Pessoal Inteligente**
 
-👩‍💻 **Maratona Feminina de Programação da UFCG** — Participação.
+Assistente pessoal desenvolvido com Python, Flask e Ollama, utilizando modelos de linguagem executados localmente.
 
-🌎 **MFP América Latina** — Vice-Diretora de Marketing.
+O projeto explora a construção de uma interface de conversação inteligente, integração com modelos locais e desenvolvimento de aplicações com Inteligência Artificial.
+
+**Technologies:** Python · Flask · Ollama
+
+[↗ Explore my GitHub repositories](https://github.com/MilenaKsouza?tab=repositories)
 
 ---
 
-## ◈ MISSION CONTROL
+### ◈ 02 — WeatherAPP
+
+**Weather Forecast Application | Aplicação de Previsão do Tempo**
+
+Aplicação web desenvolvida para consultar informações meteorológicas, integrando desenvolvimento em Python e consumo de API externa.
+
+[↗ Access the application](https://weatherapp-zmmi.onrender.com/)
+
+[↗ Explore the source code](https://github.com/MilenaKsouza?tab=repositories)
+
+---
+
+### ◈ 03 — UNEARTE
+
+**Creative Economy & Local Artisans | Economia Criativa e Artesanato Local**
+
+Projeto desenvolvido para conectar artesãos e consumidores, incentivando a comercialização de produtos artesanais e valorizando a cultura e a produção local.
+
+O projeto conquistou o **1º lugar no Ouse Criar, Cidades Criativas**.
+
+**Tools:** Figma · Marvel Prototype · ibisPaint · Adobe Illustrator · GIMP
+
+**Achievement:** 1st Place — Ouse Criar, Cidades Criativas.
+
+---
+
+### ◈ 04 — MY PORTFOLIO
+
+**Personal Developer Portfolio | Portfólio Profissional**
+
+Espaço dedicado à apresentação da minha trajetória acadêmica e profissional, projetos, certificações, experiências e conquistas na tecnologia.
+
+[↗ Visit my GitHub](https://github.com/MilenaKsouza)
+
+---
+
+## 04. ACHIEVEMENTS | CONQUISTAS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-UNEARTE%20%7C%201st%20PLACE-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-OPI%20%7C%20HONORABLE%20MENTION-6D5AE6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-OBI%20%7C%20SEMIFINALIST-4C76D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-OMA%20%7C%20SILVER%20MEDAL-8B5CF6?style=for-the-badge"/>
+
+</div>
+
+| Achievement | Recognition |
+|---|---|
+| Ouse Criar, Cidades Criativas | 1st Place — UNEARTE |
+| OPI | Honorable Mention |
+| OBI | Semifinalist |
+| OMA | Silver Medal |
+| ONHB | Participant |
+| Maratona Feminina de Programação — UFCG | Participant |
+
+**OBI Highlight:** Semifinalista da Olimpíada Brasileira de Informática, sendo a única mulher da minha cidade a alcançar essa etapa.
+
+---
+
+## 05. LEADERSHIP & EXPERIENCE | EXPERIÊNCIA
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/MFP-AMÉRICA%20LATINA-8B5CF6?style=for-the-badge"/>
+
+</div>
+
+### Maratona Feminina de Programação da América Latina
+
+**Vice-Diretora de Marketing | UNICAMP**
+
+Atuação na equipe de Marketing da MFP, iniciativa voltada ao incentivo da participação feminina na programação competitiva.
+
+Experiência em:
+
+- Estratégia e comunicação digital.
+- Planejamento de conteúdo.
+- Marketing e redes sociais.
+- Comunicação de iniciativas de tecnologia.
+- Fortalecimento da comunidade feminina na programação.
+
+---
+
+## 06. CURRENT OBJECTIVES | OBJETIVOS
 
 ```bash
-> INITIALIZING MILENA.DEV
-
-[ACTIVE]  Aprimorando fundamentos de programação
-[ACTIVE]  Desenvolvendo projetos práticos
-[ACTIVE]  Explorando Inteligência Artificial
-[ACTIVE]  Estudando desenvolvimento de software
-[ACTIVE]  Construindo minha trajetória profissional
-
-[OBJECTIVE] Transformar conhecimento em inovação.
-
-STATUS: CONTINUOUS DEVELOPMENT
+┌──────────────────────────────────────────────┐
+│           MILENA.DEV - SYSTEM LOG            │
+├──────────────────────────────────────────────┤
+│ [ACTIVE] Software Development                │
+│ [ACTIVE] Artificial Intelligence             │
+│ [ACTIVE] Programming & Algorithms            │
+│ [ACTIVE] Building personal projects          │
+│ [ACTIVE] Expanding technical knowledge       │
+│                                              │
+│ [GOAL] Technology Internship                 │
+│ [GOAL] Professional Growth                   │
+│ [GOAL] Creating meaningful solutions         │
+├──────────────────────────────────────────────┤
+│ SYSTEM STATUS: CONTINUOUS EVOLUTION          │
+└──────────────────────────────────────────────┘
 ```
 
 ---
 
-## ◈ GITHUB ANALYTICS
+## 07. GITHUB ANALYTICS | ESTATÍSTICAS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MilenaKsouza&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MilenaKsouza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=AD8AFF&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MilenaKsouza&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MilenaKsouza&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=AD8AFF&text_color=E2E8F0"/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=MilenaKsouza&theme=midnight-purple&hide_border=true"/>
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=MilenaKsouza&theme=tokyonight&hide_border=true&background=080B16&ring=AD8AFF&fire=38BDF8&currStreakLabel=AD8AFF"/>
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
+## 08. CONTRIBUTION ACTIVITY | ATIVIDADE
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MilenaKsouza&theme=react-dark&hide_border=true&area=true"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MilenaKsouza&theme=discord&no-frame=true&no-bg=true&row=1&column=6"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MilenaKsouza&bg_color=080B16&color=AD8AFF&line=8B5CF6&point=38BDF8&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/>
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION SNAKE
+## 09. GITHUB TROPHIES | CONQUISTAS NO GITHUB
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MilenaKsouza/MilenaKsouza/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=MilenaKsouza&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=10"/>
 
 </div>
 
 ---
 
-## ◈ CONNECT WITH ME
+## 10. CONTRIBUTION SNAKE | CONTRIBUIÇÕES
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/MilenaKsouza/MilenaKsouza/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+## 11. CONNECT WITH ME | CONTATO
+
+<div align="center">
+
+<a href="https://github.com/MilenaKsouza">
+<img src="https://img.shields.io/badge/GitHub-Repository-171717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <a href="https://www.linkedin.com/in/milena-karoline-346b7325a">
-<img src="https://img.shields.io/badge/LinkedIn-9747ED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://www.instagram.com/_milena.karoline">
-<img src="https://img.shields.io/badge/Instagram-9747ED?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://github.com/MilenaKsouza">
-<img src="https://img.shields.io/badge/GitHub-9747ED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
@@ -201,14 +284,14 @@ STATUS: CONTINUOUS DEVELOPMENT
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9747ED,100:090610&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101C35,50:45217A,100:080B16&height=120&section=footer"/>
 
-### `SYSTEM STATUS: ALWAYS EVOLVING`
+### SYSTEM STATUS: ALWAYS EVOLVING
 
-*"Code is my language. Innovation is my destination."*
+`LEARN` · `BUILD` · `INNOVATE` · `REPEAT`
 
-**Designed with curiosity and passion for technology.**
+**"Technology is not just what I study. It's what I build."**
 
-© 2026 — Milena Karoline
+<sub>Milena Karoline | Developer Profile | 2026</sub>
 
 </div>
