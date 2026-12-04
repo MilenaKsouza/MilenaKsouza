@@ -1,160 +1,198 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:111827,75:312e81,100:06b6d4&height=210&section=header&text=SYSTEM%20INITIALIZED&fontSize=38&fontColor=00E5FF&animation=fadeIn&fontAlignY=36&desc=DEVELOPER%20%7C%20TECH%20%7C%20INNOVATION&descSize=12&descColor=FFFFFF&descAlignY=58" />
+<!-- ===================================================== -->
+<!-- MILENA KAROLINE | DEVELOPER PROFILE -->
+<!-- JARVIS / CYBERPUNK EDITION -->
+<!-- ===================================================== -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I%27m+Milena.;Exploring+the+world+of+technology.;Learning+Artificial+Intelligence.;Building+ideas+into+technology.;The+future+is+written+in+code." />
+<div align="center">
 
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090610,50:40106B,100:9747ED&height=180&section=header&text=MILENA%20KAROLINE&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST%20%7C%20AI%20EXPLORER&descAlignY=58&descSize=13"/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black" />
-<img src="https://img.shields.io/badge/DEVELOPER-IN%20PROGRESS-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LOCATION-BRAZIL-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=B77AFF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Software+Development;Artificial+Intelligence;Building+ideas+into+reality;Welcome+to+my+digital+universe."/>
 
 </div>
 
 ---
 
-<h2 align="center">  SOBRE MIM</h2>
+## ◈ SYSTEM PROFILE
 
 ```yaml
-name: Milena Karoline dos S. Souza
-location: Campina Grande, Paraíba, Brasil
-university: Universidade Estadual da Paraíba
-degree: Análise e Desenvolvimento de Sistemas
+name: Milena Karoline
+location: Campina Grande, Paraíba, Brazil
 
-technical_background:
-  - Programação de Jogos Digitais
+education:
+  university: UEPB
+  degree: Análise e Desenvolvimento de Sistemas
+  technical_degree: Programação de Jogos Digitais
 
-professional_experience:
-  - Marketing
-  - Social Media
-  - Criação de conteúdo digital
+current_role:
+  - Vice-Diretora de Marketing da MFP
+    organization: UNICAMP
 
-interests:
-  - Desenvolvimento de Software
-  - Inteligência Artificial
-  - Machine Learning
-  - Computação Quântica
-  - Tecnologia e Inovação
+focus:
+  - Software Development
+  - Artificial Intelligence
+  - Programming
+  - Technology and Innovation
 
 mission: "Aprender, desenvolver e inovar."
+status: Always learning
 ```
 
 Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Estadual da Paraíba (UEPB)** e técnica em Programação de Jogos Digitais.
 
-Estou construindo minha trajetória na tecnologia, explorando programação, desenvolvimento de software e Inteligência Artificial.
+Tenho interesse em desenvolvimento de software, programação e Inteligência Artificial, buscando transformar conhecimentos em projetos e soluções reais.
 
-Também tenho experiência em Marketing, Comunicação e criação de conteúdo digital.
+Também possuo experiência em Marketing, Comunicação e criação de conteúdo digital.
 
-Atualmente, sou **Vice-Diretora de Marketing da Maratona Feminina de Programação da América Latina (MFP)**, organizada pela UNICAMP.
+Atualmente, sou **Vice-Diretora de Marketing da Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela UNICAMP.
 
-Acredito que a tecnologia é uma ferramenta poderosa para transformar ideias em possibilidades reais.
-
----
-
-<h2 align="center"> TECNOLOGIAS E FERRAMENTAS</h2>
-
-<div align="center">
-
-### LINGUAGENS E ESTUDOS
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-
-### FERRAMENTAS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-### ÁREAS DE INTERESSE
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-00E5FF?style=for-the-badge&logo=openai&logoColor=black" />
-<img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Quantum%20Computing-2563EB?style=for-the-badge&logo=atom&logoColor=white" />
-<img src="https://img.shields.io/badge/Software%20Development-0F766E?style=for-the-badge&logo=codefactor&logoColor=white" />
-
-</div>
+Acredito no poder da tecnologia para criar oportunidades, conectar pessoas e transformar ideias.
 
 ---
 
-<h2 align="center"> PROJETOS</h2>
+## ◈ TECH STACK
 
-<div align="center">
+### Programming Languages
 
-🚀 **Meu laboratório de ideias e desenvolvimento.**
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,html,css"/>
+</p>
 
-Aqui você encontrará projetos acadêmicos, experimentos de programação e soluções desenvolvidas durante minha jornada na tecnologia.
+### Tools & Technologies
 
-*Novos projetos serão adicionados conforme minha evolução.*
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,flask,ollama"/>
+</p>
 
-</div>
+### Areas of Interest
+
+`Artificial Intelligence` `Software Development` `Machine Learning` `Web Development` `Innovation`
 
 ---
 
-<h2 align="center"> MISSION CONTROL</h2>
+## ◈ FEATURED PROJECTS
+
+### 01. UNEARTE — Creative Economy
+
+**Plataforma para valorização do artesanato local.**
+
+Projeto desenvolvido com o objetivo de conectar artesãos e consumidores, incentivando a comercialização de produtos artesanais e fortalecendo a economia criativa.
+
+<kbd>1º LUGAR — OUSE CRIAR, CIDADES CRIATIVAS</kbd>
+
+Tecnologias e ferramentas: Figma, Marvel Prototype, ibisPaint, Adobe Illustrator e GIMP.
+
+### 02. WeatherAPP — Weather Forecast
+
+Aplicação de previsão do tempo desenvolvida com Python, Flask e integração com a OpenWeather API.
+
+🔗 [Acessar aplicação](https://weatherapp-zmmi.onrender.com/)
+
+🔗 [Repositório GitHub](https://github.com/MilenaKsouza/WeatherApp)
+
+### 03. MILIS AI — Personal Assistant
+
+Assistente pessoal de Inteligência Artificial desenvolvido com Python, Flask e Ollama, utilizando modelo de linguagem executado localmente.
+
+Projeto experimental voltado à construção de uma interface inteligente de conversação.
+
+🔗 [Repositório GitHub](https://github.com/MilenaKsouza/Milis)
+
+### 04. MY PORTFOLIO
+
+Meu espaço profissional para apresentar projetos, experiências, certificações e minha trajetória na tecnologia.
+
+🔗 [Acessar portfólio](https://github.com/MilenaKsouza/meu-portfolio)
+
+---
+
+## ◈ ACHIEVEMENTS & RECOGNITION
+
+🏆 **UNEARTE** — 1º lugar no Ouse Criar, Cidades Criativas.
+
+🥇 **OPI** — Menção Honrosa na Olimpíada Paraibana de Informática.
+
+💻 **OBI** — Semifinalista da Olimpíada Brasileira de Informática, sendo a única mulher da minha cidade nessa etapa.
+
+🥈 **OMA** — Medalha de Prata.
+
+📚 **ONHB** — Participação na Olimpíada Nacional em História do Brasil.
+
+👩‍💻 **Maratona Feminina de Programação da UFCG** — Participação.
+
+🌎 **MFP América Latina** — Vice-Diretora de Marketing.
+
+---
+
+## ◈ MISSION CONTROL
 
 ```bash
-┌──────────────────────────────────────────────┐
-│           MILENA'S DEVELOPER TERMINAL        │
-├──────────────────────────────────────────────┤
-│                                              │
-│  [ACTIVE]  Aprimorar fundamentos de código  │
-│  [ACTIVE]  Desenvolver projetos práticos    │
-│  [ACTIVE]  Explorar Inteligência Artificial │
-│  [ACTIVE]  Estudar Machine Learning         │
-│  [FUTURE]  Criar soluções inovadoras        │
-│                                              │
-├──────────────────────────────────────────────┤
-│  STATUS: CONTINUOUS DEVELOPMENT              │
-└──────────────────────────────────────────────┘
+> INITIALIZING MILENA.DEV
+
+[ACTIVE]  Aprimorando fundamentos de programação
+[ACTIVE]  Desenvolvendo projetos práticos
+[ACTIVE]  Explorando Inteligência Artificial
+[ACTIVE]  Estudando desenvolvimento de software
+[ACTIVE]  Construindo minha trajetória profissional
+
+[OBJECTIVE] Transformar conhecimento em inovação.
+
+STATUS: CONTINUOUS DEVELOPMENT
 ```
 
 ---
 
-<h2 align="center"> GITHUB ANALYTICS</h2>
+## ◈ GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MilenaKsouza&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MilenaKsouza&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MilenaKsouza&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MilenaKsouza&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=MilenaKsouza&theme=tokyonight&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com?user=MilenaKsouza&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 ---
 
-<h2 align="center"> CONTRIBUTION ACTIVITY</h2>
+## ◈ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MilenaKsouza&bg_color=0d1117&color=00e5ff&line=7c3aed&point=ffffff&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MilenaKsouza&theme=react-dark&hide_border=true&area=true"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=MilenaKsouza&theme=discord&no-frame=true&no-bg=true&row=1&column=6"/>
 
 </div>
 
 ---
 
-<h2 align="center"> GITHUB TROPHIES</h2>
+## ◈ CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=MilenaKsouza&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" />
+<img src="https://raw.githubusercontent.com/MilenaKsouza/MilenaKsouza/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
 ---
 
-<h2 align="center"> CONECTE-SE COMIGO</h2>
+## ◈ CONNECT WITH ME
 
 <div align="center">
+
+<a href="https://www.linkedin.com/in/milena-karoline-346b7325a">
+<img src="https://img.shields.io/badge/LinkedIn-9747ED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/_milena.karoline">
+<img src="https://img.shields.io/badge/Instagram-9747ED?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
 <a href="https://github.com/MilenaKsouza">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="mailto:milena.karoline.dss@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-9747ED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -163,19 +201,14 @@ Aqui você encontrará projetos acadêmicos, experimentos de programação e sol
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:020617&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9747ED,100:090610&height=100&section=footer"/>
 
 ### `SYSTEM STATUS: ALWAYS EVOLVING`
 
-**"Code is my language. Innovation is my destination."**
+*"Code is my language. Innovation is my destination."*
 
-<sub>Designed with curiosity and passion for technology | Milena © 2026</sub>
+**Designed with curiosity and passion for technology.**
 
-<br/>
+© 2026 — Milena Karoline
 
-<img src="https://komarev.com/ghpvc/?username=MilenaKsouza&style=flat-square&color=06B6D4&label=PROFILE+VIEWS" />
-
-</div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MilenaKsouza/MilenaKsouza/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
