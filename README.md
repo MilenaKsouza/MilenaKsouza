@@ -1,297 +1,159 @@
-<!-- ======================================================
-     MILENA KAROLINE | JARVIS DEVELOPER SYSTEM
-     GitHub Profile README
-====================================================== -->
+<!-- ⚠️ Troque SEU_USUARIO pelo seu @ do GitHub e preencha os links de contato no final -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,40:17113D,75:45217A,100:101C35&text=MILENA%20KAROLINE&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=62&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=230&section=header&text=Olá,%20mundo!%20👩‍💻&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Tecnologia%20•%20Criatividade%20•%20Inovação&descSize=20&descAlignY=60" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=AD8AFF&center=true&vCenter=true&width=650&lines=%3E+Initializing+Milena.dev...;%3E+System+online.;%3E+Software+Development+%7C+AI+Explorer;%3E+Turning+ideas+into+technology." alt="Typing animation"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&multiline=true&width=720&height=100&lines=%3E+Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;%3E+T%C3%A9cnica+em+Programa%C3%A7%C3%A3o+de+Jogos+Digitais;%3E+Apaixonada+por+IA%2C+c%C3%B3digo+e+inova%C3%A7%C3%A3o+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-8B5CF6?style=flat-square&labelColor=10101A"/>
-<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-38BDF8?style=flat-square&labelColor=10101A"/>
-<img src="https://img.shields.io/badge/LOCATION-BRAZIL-8B5CF6?style=flat-square&labelColor=10101A"/>
+![UEPB](https://img.shields.io/badge/UEPB-ADS-7B2FFF?style=for-the-badge&logo=googlescholar&logoColor=white)
+![ECIT](https://img.shields.io/badge/ECIT-Jogos%20Digitais-FF00E5?style=for-the-badge&logo=unity&logoColor=white)
+![MFP](https://img.shields.io/badge/MFP-Vice--Diretora%20de%20Marketing-00F5FF?style=for-the-badge&logo=women&logoColor=black)
+![IA](https://img.shields.io/badge/Foco-Intelig%C3%AAncia%20Artificial-39FF14?style=for-the-badge&logo=openai&logoColor=black)
 
 </div>
 
 ---
 
-<div align="center">
-
-### ◈ SYSTEM OVERVIEW
-
-`DEVELOPER PROFILE` · `EDUCATION` · `PROJECTS` · `ACHIEVEMENTS`
-
-</div>
-
-## 01. ABOUT ME | SOBRE MIM
+## 👩‍💻 `./sobre-mim`
 
 ```python
-class MilenaKaroline:
-
-    def __init__(self):
-        self.name = "Milena Karoline"
-        self.location = "Campina Grande, Brazil"
-        self.university = "UEPB"
-        self.degree = "Systems Analysis and Development"
-        self.technical_degree = "Digital Game Programming"
-
-        self.interests = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Programming",
-            "Technology & Innovation"
-        ]
-
-        self.current_role = "Vice-Director of Marketing - MFP"
-
-    def mission(self):
-        return "Transforming ideas into technology."
+class Dev:
+    nome      = "Seu Nome"
+    graduacao = "Análise e Desenvolvimento de Sistemas @ UEPB"
+    tecnico   = "Programação de Jogos Digitais @ ECIT Prof. Bráulio Maia Júnior"
+    cidade    = "Campina Grande, Paraíba 🇧🇷"
+    foco      = ["Desenvolvimento de Software", "Inteligência Artificial", "Programação"]
+    missao    = "Conectar tecnologia, criatividade e inovação 💡"
+    mulheres_na_tech = True  # sempre!
 ```
 
-Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Estadual da Paraíba (UEPB)** e técnica em **Programação de Jogos Digitais**.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Estadual da Paraíba (UEPB)** e **técnica em Programação de Jogos Digitais pela ECIT Professor Bráulio Maia Júnior**. Minha trajetória é marcada pelo interesse em **tecnologia, programação, desenvolvimento de software e Inteligência Artificial**, além da participação em competições, projetos e iniciativas educacionais.
 
-Minha trajetória na tecnologia é marcada pela curiosidade, aprendizado contínuo e vontade de desenvolver soluções que gerem impacto real.
-
-Tenho interesse em desenvolvimento de software, programação e Inteligência Artificial, explorando novas ferramentas e colocando conhecimentos em prática por meio de projetos.
-
-Também atuo na área de Marketing e Comunicação. Atualmente, sou **Vice-Diretora de Marketing da Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela UNICAMP.
-
-**EN:** Systems Analysis and Development student, Digital Game Programming technician and technology enthusiast. Exploring software development and artificial intelligence while building projects and expanding my experience in technology.
+Minha caminhada é construída a partir da **busca constante por conhecimento**, da participação em iniciativas acadêmicas e do desenvolvimento de projetos que unem **tecnologia, criatividade e inovação**.
 
 ---
 
-## 02. TECHNOLOGY STACK | TECNOLOGIAS
+## 🏆 `./competicoes`
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
-
-### Development & Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,flask,figma,ollama&theme=dark" />
-
-### Other Tools
-
-<img src="https://skillicons.dev/icons?i=canva,illustrator&theme=dark" />
+| 🎖️ Conquista | 📍 Competição |
+|:---|:---|
+| 🥉 **Menção Honrosa** | Olimpíada Paraibana de Informática (**OPI**) |
+| 🚀 **Semifinalista** | Olimpíada Brasileira de Informática (**OBI**) — *a única mulher da minha cidade a alcançar essa etapa!* |
+| 🥈 **Medalha de Prata** | Olimpíada de Matemática (**OMA**) |
+| 📚 **Participante** | Olimpíada Nacional em História do Brasil (**ONHB**) |
+| 👩‍💻 **Participante** | Maratona Feminina de Programação da **UFCG** |
 
 </div>
 
-**Areas of Interest**
+---
 
-`Artificial Intelligence` `Software Engineering` `Web Development` `Innovation` `Creative Technology`
+## 💡 `./inovacao`
+
+### 🥇 1º Lugar — Ouse Criar, Cidades Criativas
+Conquistei o **1º lugar** com o projeto **UNEARTE**: uma proposta de aplicativo voltada à **valorização do artesanato local** e à **conexão entre artesãos e consumidores**.
+
+**Ferramentas utilizadas no projeto:**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Marvel](https://img.shields.io/badge/Marvel%20Prototype-00F5FF?style=for-the-badge&logo=marvelapp&logoColor=black)
+![ibisPaint](https://img.shields.io/badge/ibisPaint-FF00E5?style=for-the-badge&logo=paintdotnet&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white)
 
 ---
 
-## 03. FEATURED PROJECTS | PROJETOS
+## 🌐 `./comunidade-e-eventos`
+
+- 💜 **Vice-Diretora de Marketing** da **Maratona Feminina de Programação da América Latina (MFP)**, iniciativa organizada pela **UNICAMP**, contribuindo com comunicação, marketing e o fortalecimento da participação feminina na tecnologia.
+- 🎤 **Expotec 2026**
+- 🌱 **Projeto Caminhos Digitais** — Governo da Paraíba
+- 🏃‍♀️ **Maratona Feminina de Programação** — UFCG
+
+---
+
+## 🚀 `./projetos`
 
 <div align="center">
 
-### SELECTED DEVELOPMENT PROJECTS
+| 🔥 Projeto | 📝 Descrição | 🛠️ Stack |
+|:---:|:---|:---|
+| 🌦️ **WeatherAPP** | Aplicação de clima em tempo real | `Python` `Flask` |
+| 🤖 **MILIS AI** | Assistente de Inteligência Artificial próprio | `Python` `Ollama` |
+| 💼 **Portfólio Profissional** | Meu cartão de visitas no mundo dev | `Web` `GitHub` |
+| 🎨 **UNEARTE** | App de valorização do artesanato local *(1º lugar)* | `Figma` `Design` |
 
 </div>
 
-### ◈ 01 — MILIS AI
-
-**Personal AI Assistant | Assistente Pessoal Inteligente**
-
-Assistente pessoal desenvolvido com Python, Flask e Ollama, utilizando modelos de linguagem executados localmente.
-
-O projeto explora a construção de uma interface de conversação inteligente, integração com modelos locais e desenvolvimento de aplicações com Inteligência Artificial.
-
-**Technologies:** Python · Flask · Ollama
-
-[↗ Explore my GitHub repositories](https://github.com/MilenaKsouza?tab=repositories)
+> 📌 *Fixe seus melhores repositórios aqui no perfil para dar destaque!*
 
 ---
 
-### ◈ 02 — WeatherAPP
-
-**Weather Forecast Application | Aplicação de Previsão do Tempo**
-
-Aplicação web desenvolvida para consultar informações meteorológicas, integrando desenvolvimento em Python e consumo de API externa.
-
-[↗ Access the application](https://weatherapp-zmmi.onrender.com/)
-
-[↗ Explore the source code](https://github.com/MilenaKsouza?tab=repositories)
-
----
-
-### ◈ 03 — UNEARTE
-
-**Creative Economy & Local Artisans | Economia Criativa e Artesanato Local**
-
-Projeto desenvolvido para conectar artesãos e consumidores, incentivando a comercialização de produtos artesanais e valorizando a cultura e a produção local.
-
-O projeto conquistou o **1º lugar no Ouse Criar, Cidades Criativas**.
-
-**Tools:** Figma · Marvel Prototype · ibisPaint · Adobe Illustrator · GIMP
-
-**Achievement:** 1st Place — Ouse Criar, Cidades Criativas.
-
----
-
-### ◈ 04 — MY PORTFOLIO
-
-**Personal Developer Portfolio | Portfólio Profissional**
-
-Espaço dedicado à apresentação da minha trajetória acadêmica e profissional, projetos, certificações, experiências e conquistas na tecnologia.
-
-[↗ Visit my GitHub](https://github.com/MilenaKsouza)
-
----
-
-## 04. ACHIEVEMENTS | CONQUISTAS
+## 🛠️ `./tech-stack`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-UNEARTE%20%7C%201st%20PLACE-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-OPI%20%7C%20HONORABLE%20MENTION-6D5AE6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-OBI%20%7C%20SEMIFINALIST-4C76D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-OMA%20%7C%20SILVER%20MEDAL-8B5CF6?style=for-the-badge"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=00F5FF)
+![Ollama](https://img.shields.io/badge/Ollama-7B2FFF?style=for-the-badge&logo=ollama&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
-| Achievement | Recognition |
-|---|---|
-| Ouse Criar, Cidades Criativas | 1st Place — UNEARTE |
-| OPI | Honorable Mention |
-| OBI | Semifinalist |
-| OMA | Silver Medal |
-| ONHB | Participant |
-| Maratona Feminina de Programação — UFCG | Participant |
+---
 
-**OBI Highlight:** Semifinalista da Olimpíada Brasileira de Informática, sendo a única mulher da minha cidade a alcançar essa etapa.
+## 🎓 `./formacao-e-cursos`
+
+- 🎓 **Análise e Desenvolvimento de Sistemas** — UEPB *(em andamento)*
+- 🎮 **Técnica em Programação de Jogos Digitais** — ECIT Professor Bráulio Maia Júnior
+- 📱 **Mídia Social**
+- 🧠 **Inteligência Artificial: Princípios e Aplicações**
 
 ---
 
-## 05. LEADERSHIP & EXPERIENCE | EXPERIÊNCIA
+## 📊 `./github-stats`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MFP-AMÉRICA%20LATINA-8B5CF6?style=for-the-badge"/>
-
-</div>
-
-### Maratona Feminina de Programação da América Latina
-
-**Vice-Diretora de Marketing | UNICAMP**
-
-Atuação na equipe de Marketing da MFP, iniciativa voltada ao incentivo da participação feminina na programação competitiva.
-
-Experiência em:
-
-- Estratégia e comunicação digital.
-- Planejamento de conteúdo.
-- Marketing e redes sociais.
-- Comunicação de iniciativas de tecnologia.
-- Fortalecimento da comunidade feminina na programação.
-
----
-
-## 06. CURRENT OBJECTIVES | OBJETIVOS
-
-```bash
-┌──────────────────────────────────────────────┐
-│           MILENA.DEV - SYSTEM LOG            │
-├──────────────────────────────────────────────┤
-│ [ACTIVE] Software Development                │
-│ [ACTIVE] Artificial Intelligence             │
-│ [ACTIVE] Programming & Algorithms            │
-│ [ACTIVE] Building personal projects          │
-│ [ACTIVE] Expanding technical knowledge       │
-│                                              │
-│ [GOAL] Technology Internship                 │
-│ [GOAL] Professional Growth                   │
-│ [GOAL] Creating meaningful solutions         │
-├──────────────────────────────────────────────┤
-│ SYSTEM STATUS: CONTINUOUS EVOLUTION          │
-└──────────────────────────────────────────────┘
-```
-
----
-
-## 07. GITHUB ANALYTICS | ESTATÍSTICAS
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MilenaKsouza&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=AD8AFF&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MilenaKsouza&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=AD8AFF&text_color=E2E8F0"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF00E5&text_color=FFFFFF" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MilenaKsouza&theme=tokyonight&hide_border=true&background=080B16&ring=AD8AFF&fire=38BDF8&currStreakLabel=AD8AFF"/>
+<img src="https://streak-stats.demolab.com/?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=0D1117&ring=FF00E5&fire=FF9A00&currStreakLabel=00F5FF" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=onedark&no-frame=true&no-bg=true&margin-w=8" />
 
 </div>
 
 ---
 
-## 08. CONTRIBUTION ACTIVITY | ATIVIDADE
+## 📫 `./contato`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MilenaKsouza&bg_color=080B16&color=AD8AFF&line=8B5CF6&point=38BDF8&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
+[![Instagram](https://img.shields.io/badge/Instagram-FF00E5?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU_INSTAGRAM)
+[![Email](https://img.shields.io/badge/Email-00F5FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:SEU_EMAIL)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-7B2FFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SEU_PORTFOLIO)
 
-</div>
+<br/>
 
----
+```diff
++ "Mulheres na tecnologia não são exceção, são o futuro." 💜
+```
 
-## 09. GITHUB TROPHIES | CONQUISTAS NO GITHUB
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=MilenaKsouza&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=10"/>
-
-</div>
-
----
-
-## 10. CONTRIBUTION SNAKE | CONTRIBUIÇÕES
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/MilenaKsouza/MilenaKsouza/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
-
-</div>
-
----
-
-## 11. CONNECT WITH ME | CONTATO
-
-<div align="center">
-
-<a href="https://github.com/MilenaKsouza">
-<img src="https://img.shields.io/badge/GitHub-Repository-171717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/milena-karoline-346b7325a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/_milena.karoline">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101C35,50:45217A,100:080B16&height=120&section=footer"/>
-
-### SYSTEM STATUS: ALWAYS EVOLVING
-
-`LEARN` · `BUILD` · `INNOVATE` · `REPEAT`
-
-**"Technology is not just what I study. It's what I build."**
-
-<sub>Milena Karoline | Developer Profile | 2026</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" width="100%"/>
 
 </div>
